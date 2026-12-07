@@ -1,0 +1,452 @@
+/* General Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0f172a;
+    color: #f8fafc;
+    line-height: 1.6;
+}
+
+/* Navigation */
+header {
+    background: #111827;
+    padding: 20px 8%;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #38bdf8;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+}
+
+.nav-links a:hover {
+    color: #38bdf8;
+}
+
+/* Hero Section */
+.hero {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    padding: 60px 10%;
+}
+
+.intro {
+    color: #38bdf8;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: 50px;
+}
+
+.hero h1 span {
+    color: #38bdf8;
+}
+
+.hero h2 {
+    color: #94a3b8;
+    margin: 10px 0;
+}
+
+.description {
+    max-width: 550px;
+    margin: 20px 0;
+    color: #cbd5e1;
+}
+
+.btn {
+    display: inline-block;
+    background: #38bdf8;
+    color: #0f172a;
+    padding: 12px 25px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background: #7dd3fc;
+}
+
+/* Sections */
+.section {
+    padding: 80px 10%;
+    text-align: center;
+}
+
+.section h2 {
+    font-size: 32px;
+    color: #38bdf8;
+    margin-bottom: 25px;
+}
+
+.section p {
+    color: #cbd5e1;
+}
+
+/* Skills */
+.skills-container,
+.project-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.skill {
+    background: #1e293b;
+    border: 1px solid #38bdf8;
+    padding: 15px 30px;
+    border-radius: 8px;
+}
+
+/* Projects */
+.project-card {
+    background: #1e293b;
+    padding: 30px;
+    width: 250px;
+    border-radius: 10px;
+    border: 1px solid #334155;
+}
+
+.project-card h3 {
+    color: #38bdf8;
+    margin-bottom: 10px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #111827;
+    color: #94a3b8;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .hero {
+        min-height: 70vh;
+    }
+}
+
+
+/* Bubble Container */
+.bubble-container {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: -1;
+}
+
+/* Individual Bubbles */
+.bubble {
+    position: absolute;
+    bottom: -150px;
+    display: block;
+    border-radius: 50%;
+    border: 1px solid rgba(56, 189, 248, 0.5);
+    background: rgba(56, 189, 248, 0.08);
+    box-shadow:
+        inset 0 0 15px rgba(56, 189, 248, 0.15),
+        0 0 15px rgba(56, 189, 248, 0.15);
+
+    animation: floatBubble 15s infinite linear;
+}
+
+/* Different Bubble Sizes and Positions */
+.bubble:nth-child(1) {
+    width: 40px;
+    height: 40px;
+    left: 10%;
+    animation-duration: 12s;
+}
+
+.bubble:nth-child(2) {
+    width: 70px;
+    height: 70px;
+    left: 20%;
+    animation-duration: 18s;
+    animation-delay: 2s;
+}
+
+.bubble:nth-child(3) {
+    width: 25px;
+    height: 25px;
+    left: 35%;
+    animation-duration: 10s;
+    animation-delay: 4s;
+}
+
+.bubble:nth-child(4) {
+    width: 90px;
+    height: 90px;
+    left: 50%;
+    animation-duration: 20s;
+    animation-delay: 1s;
+}
+
+.bubble:nth-child(5) {
+    width: 35px;
+    height: 35px;
+    left: 65%;
+    animation-duration: 14s;
+    animation-delay: 3s;
+}
+
+.bubble:nth-child(6) {
+    width: 60px;
+    height: 60px;
+    left: 80%;
+    animation-duration: 17s;
+    animation-delay: 5s;
+}
+
+.bubble:nth-child(7) {
+    width: 20px;
+    height: 20px;
+    left: 90%;
+    animation-duration: 11s;
+    animation-delay: 2s;
+}
+
+.bubble:nth-child(8) {
+    width: 50px;
+    height: 50px;
+    left: 40%;
+    animation-duration: 16s;
+    animation-delay: 6s;
+}
+
+.bubble:nth-child(9) {
+    width: 30px;
+    height: 30px;
+    left: 75%;
+    animation-duration: 13s;
+    animation-delay: 7s;
+}
+
+.bubble:nth-child(10) {
+    width: 80px;
+    height: 80px;
+    left: 5%;
+    animation-duration: 19s;
+    animation-delay: 8s;
+}
+
+.bubble:nth-child(11) {
+    width: 45px;
+    height: 45px;
+    left: 55%;
+    animation-duration: 15s;
+    animation-delay: 9s;
+}
+
+.bubble:nth-child(12) {
+    width: 65px;
+    height: 65px;
+    left: 95%;
+    animation-duration: 21s;
+    animation-delay: 4s;
+}
+
+
+/* Floating Animation */
+@keyframes floatBubble {
+    0% {
+        transform: translateY(0) translateX(0) scale(0.7);
+        opacity: 0;
+    }
+
+    10% {
+        opacity: 0.7;
+    }
+
+    50% {
+        transform: translateY(-55vh) translateX(35px) scale(1);
+        opacity: 0.5;
+    }
+
+    90% {
+        opacity: 0.4;
+    }
+
+    100% {
+        transform: translateY(-115vh) translateX(-30px) scale(1.2);
+        opacity: 0;
+    }
+}
+
+/* =========================
+   BUTTON HOVER ANIMATION
+========================= */
+
+.btn {
+    position: relative;
+    overflow: hidden;
+    transition: all 0.35s ease;
+    box-shadow: 0 0 0 transparent;
+}
+
+/* Glowing Hover */
+.btn:hover {
+    transform: translateY(-7px) scale(1.04);
+    background: #0f172a;
+    color: #38bdf8;
+    box-shadow:
+        0 0 10px #38bdf8,
+        0 0 25px rgba(56, 189, 248, 0.5);
+}
+
+/* Light Sweep */
+.btn::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -120%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(
+        120deg,
+        transparent,
+        rgba(255, 255, 255, 0.35),
+        transparent
+    );
+    transition: left 0.6s ease;
+}
+
+.btn:hover::before {
+    left: 120%;
+}
+
+.btn:active {
+    transform: scale(0.95);
+}
+
+/* =========================
+   PROJECT CARD ANIMATION
+========================= */
+
+.project-card {
+    position: relative;
+    transition: all 0.4s ease;
+    overflow: hidden;
+}
+
+.project-card:hover {
+    transform: translateY(-12px);
+    border-color: #38bdf8;
+
+    box-shadow:
+        0 10px 30px rgba(56, 189, 248, 0.2),
+        0 0 15px rgba(56, 189, 248, 0.15);
+}
+
+.project-card h3 {
+    transition: all 0.3s ease;
+}
+
+.project-card:hover h3 {
+    color: #7dd3fc;
+    transform: translateX(5px);
+}
+
+/* Skill Hover Animation */
+.skill {
+    transition: all 0.3s ease;
+    cursor: default;
+}
+
+.skill:hover {
+    transform: translateY(-6px) scale(1.08);
+    background: #38bdf8;
+    color: #0f172a;
+    box-shadow: 0 0 20px rgba(56, 189, 248, 0.5);
+}
+
+/* =========================
+   NAVIGATION ANIMATION
+========================= */
+
+.nav-links a {
+    transition: all 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #38bdf8;
+    text-shadow: 0 0 12px #38bdf8;
+    transform: translateY(-3px);
+}
+
+/* =========================
+   RESPONSIVE ANIMATIONS
+========================= */
+
+@media (max-width: 768px) {
+    .bubble:nth-child(n+9) {
+        display: none;
+    }
+
+    .project-card:hover {
+        transform: translateY(-5px);
+    }
+
+    .btn:hover {
+        transform: translateY(-3px);
+    }
+}
+
+/* Accessibility: Reduce Motion */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+    }
+}
